@@ -42,10 +42,10 @@ server {
 
 ### Cooking 脚手架的使用方法
 
-也可以通过 cookingjs 初始化项目, 更容易生成项目信息:
+也可以通过 cooking 初始化项目, 更容易生成项目信息:
 
 ```bash
-npm i cooking -g
+npm i cooking-cli -g
 
 mkdir test-vue && cd test-vue
 cooking init vue-pages
